@@ -1,0 +1,15 @@
+[tools]
+node = "24.21.0"
+pnpm = "10.34.6"
+
+[tasks.setup]
+description = "Install locked project dependencies"
+run = "pnpm install --frozen-lockfile"
+
+[tasks.generate]
+description = "Generate the resume PDF"
+run = "pnpm generate"
+
+[tasks.format]
+description = "Format source files with Prettier"
+run = "pnpm format"

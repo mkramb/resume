@@ -1,4 +1,14 @@
-# pdflatex output
-*.aux
-*.log
-*.out
+# temporary files
+/output/*.pdf.*.tmp
+
+# system files
+.DS_Store
+Thumbs.db
+*.pem
+
+# node dependencies
+node_modules
+.pnpm-store
+
+# ai tooling
+.memsearch

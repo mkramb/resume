@@ -1,0 +1,4 @@
+node_modules/
+output/
+assets/fonts/
+pnpm-lock.yaml
