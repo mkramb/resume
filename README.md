@@ -29,9 +29,6 @@ Edit `src/Cv.tsx` to update the resume. Layout components live in `src/pdf/layou
 and styling lives in `src/pdf/styles.ts`. Run `mise run generate` to review your changes
 and `mise run format` to format the source. VS Code also formats on save with Prettier.
 
-The Checkout.com description uses explicit line breaks to match the original layout.
-Adjust them if you rewrite that description.
-
 ## Fonts
 
 The PDF uses three unmodified TeX Gyre Pagella 2.501 OpenType faces: Regular, Bold,

@@ -37,7 +37,14 @@ export function CvDocument({
   children: ReactNode;
 }) {
   return (
-    <Document title={`${name} — Resume`} author={name} subject={role} language="en-GB">
+    <Document
+      title={`${name} — Resume`}
+      author={name}
+      subject={role}
+      language="en-GB"
+      creator=""
+      producer=""
+    >
       <Page size={pageSize} style={styles.page}>
         <View wrap={false}>
           <Text style={styles.title}>
@@ -94,16 +101,8 @@ export function Bullet({ label, children }: { label?: string; children: ReactNod
   );
 }
 
-export function Paragraph({
-  children,
-  spacing,
-}: {
-  children: ReactNode;
-  spacing?: 'dense' | 'narrow';
-}) {
-  const spacingStyle =
-    spacing === 'dense' ? styles.denseLine : spacing === 'narrow' ? styles.narrowLine : {};
-  return <Text style={[styles.paragraph, spacingStyle]}>{children}</Text>;
+export function Paragraph({ children }: { children: ReactNode }) {
+  return <Text style={styles.paragraph}>{children}</Text>;
 }
 
 interface CompanyProps {
@@ -127,13 +126,13 @@ function DateRange({ dates }: { dates: string }) {
   );
 }
 
-function CompanyRow({ company, href, detail }: CompanyProps & { detail: ReactNode }) {
+function CompanyRow({ company, href, location }: CompanyProps & { location: string }) {
   return (
     <View style={styles.headingRow}>
       <Text style={styles.company}>
         <CvLink href={href}>{company}</CvLink>
       </Text>
-      <Text style={styles.smallCaps}>{detail}</Text>
+      <Text style={styles.smallCaps}>{location}</Text>
     </View>
   );
 }
@@ -143,7 +142,7 @@ interface ExperienceProps extends CompanyProps {
   role: string;
   dates: string;
   children: ReactNode;
-  achievements?: ReactNode[];
+  achievements?: string[];
 }
 
 export function Experience({
@@ -157,8 +156,8 @@ export function Experience({
 }: ExperienceProps) {
   return (
     <View style={styles.entry} wrap={false}>
-      <CompanyRow company={company} href={href} detail={location} />
-      <View style={[styles.headingRow, styles.position]}>
+      <CompanyRow company={company} href={href} location={location} />
+      <View style={styles.headingRow}>
         <Text style={styles.positionTitle}>{role}</Text>
         <Text style={styles.italic}>
           <DateRange dates={dates} />
@@ -168,20 +167,12 @@ export function Experience({
         {children}
         {achievements && (
           <View style={styles.achievements}>
-            {achievements.map((achievement, index) => (
-              <Bullet key={index}>{achievement}</Bullet>
+            {achievements.map((achievement) => (
+              <Bullet key={achievement}>{achievement}</Bullet>
             ))}
           </View>
         )}
       </View>
-    </View>
-  );
-}
-
-export function PreviousExperience({ company, href, dates }: CompanyProps & { dates: string }) {
-  return (
-    <View style={styles.previousEntry} wrap={false}>
-      <CompanyRow company={company} href={href} detail={<DateRange dates={dates} />} />
     </View>
   );
 }

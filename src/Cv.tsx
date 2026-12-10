@@ -1,13 +1,5 @@
 import { Text, View } from '@react-pdf/renderer';
-import {
-  Bullet,
-  CvDocument,
-  CvLink,
-  Experience,
-  Paragraph,
-  PreviousExperience,
-  Section,
-} from './pdf/layout.js';
+import { Bullet, CvDocument, CvLink, Experience, Paragraph, Section } from './pdf/layout.js';
 import { styles } from './pdf/styles.js';
 
 export function Cv() {
@@ -30,42 +22,36 @@ export function Cv() {
       <Section title="Highlights" variant="first">
         <View style={styles.sectionList}>
           <Bullet label="SRE Culture">
-            Enabled workflows that previously required hours to complete to run in under a minute by
-            leveraging cloud services and optimizing build tools across the organization.
-            Additionally, I bring valuable experience from{' '}
-            <Text style={styles.tightHighlightLine}>
-              industry-leading companies such as Atlassian and CloudBees, where I contributed to
-              driving efficiency and innovation at
-            </Text>{' '}
-            scale.
+            Cut workflow runtimes from hours to under a minute by using cloud services and
+            optimizing build tools across the organization. I brought the same focus on efficiency
+            to industry leaders Atlassian and CloudBees, where I helped improve engineering
+            workflows at scale.
           </Bullet>
           <Bullet label="Service Orchestration">
-            I possess in-depth expertise in AWS and Kubernetes, with a proven track record of
-            championing the adoption of telemetry across the entire technology stack. By integrating
-            advanced monitoring tools and practices, I have empowered teams to gain actionable
-            insights into system performance and reliability.
+            Led telemetry adoption across the technology stack, drawing on deep experience with AWS
+            and Kubernetes. By integrating monitoring tools and practices into engineering
+            workflows, I helped teams understand how their services were performing and make
+            better-informed decisions about reliability.
           </Bullet>
           <Bullet label="Courage to spark change">
-            Continuous improvement is a collective responsibility, but taking action is an
-            individual commitment. A prime example of this is winning{' '}
-            <CvLink href="https://youtu.be/gdmrfGAZB0g?t=415">a hackathon at Atlassian</CvLink>{' '}
-            <Text style={styles.tightHighlightLine}>
-              and successfully transforming the idea into a
-            </Text>{' '}
-            shipped product, demonstrating initiative, collaboration, and execution.
+            Continuous improvement is a team effort, and it often starts with someone willing to try
+            a new idea. After winning{' '}
+            <CvLink href="https://youtu.be/gdmrfGAZB0g?t=415">a hackathon at Atlassian</CvLink>, I
+            worked with teammates to turn the idea into a product, taking it from prototype to
+            release.
           </Bullet>
         </View>
       </Section>
 
       <Section title="Technical Proficiencies">
         <View style={styles.sectionList}>
-          <Bullet label="AI Focus">
-            Agentic systems for document processing, commerce workflows, and practical AI adoption.
+          <Bullet label="Applied AI">
+            Agent harnesses and AI workflows for document processing and commerce.
           </Bullet>
           <Bullet label="Cloud & Observability">
-            Kubernetes, serverless platforms, and OpenTelemetry.
+            AWS, Kubernetes, serverless architecture, and OpenTelemetry.
           </Bullet>
-          <Bullet label="Event-Driven Systems">NATS, Kafka, and Redis.</Bullet>
+          <Bullet label="Event-Driven Architecture">NATS, Kafka, and Redis.</Bullet>
         </View>
       </Section>
 
@@ -79,12 +65,10 @@ export function Cv() {
             dates="Mar ’26 – Present"
           >
             <Paragraph>
-              Designing federated functionality that helps organizations collaborate on supplier
-              risk.
-            </Paragraph>
-            <Paragraph>
-              Driving AI adoption in product and engineering workflows to accelerate analysis,
-              delivery, and operations.
+              Own the delivery of AI features that help customers assess and manage supplier risk.
+              Develop the agent harness that brings those capabilities into the product and supports
+              new customer-facing workflows. Lead AI adoption across engineering, helping teams
+              identify where AI can improve their day-to-day work.
             </Paragraph>
           </Experience>
 
@@ -111,16 +95,14 @@ export function Cv() {
             role="Senior Principal Engineer"
             dates="Oct ’21 – Apr ’25"
             achievements={[
-              'Improved allocation throughput to 100,000+ events per second, directly increasing deal participation (10+%).',
-              'Implemented horizontal scaling and retry strategies that reduced failed allocations by 95%.',
+              'Scaled allocation to 100,000+ events per second, increasing deal participation by more than 10%.',
+              'Cut failed allocations by 95% through horizontal scaling and automated retries.',
             ]}
           >
             <Paragraph>
-              Owned the rebuild of internal accounting and allocation platforms used for retail
-              investor participation in IPOs. Partnered with Data and Strategy teams to deliver
-              scalable allocation models that could handle 10x higher transaction volumes. Advised
-              the CTO on pitching new product opportunities and translated strategy into Product
-              features.
+              Led the rebuild of accounting and allocation platforms for retail IPO participation.
+              Worked with Data and Strategy to support 10× the transaction volume and advised the
+              CTO on new product opportunities.
             </Paragraph>
           </Experience>
 
@@ -131,24 +113,14 @@ export function Cv() {
             role="Senior Engineering Manager"
             dates="May ’20 – Oct ’21"
             achievements={[
-              'Scaled Payment Links to process tens of millions of transactions annually with 99.999% availability.',
-              <Text key="integration" style={styles.tightAchievement}>
-                Enabled rapid integration of new payment methods, reducing merchant go-live
-                timelines from days to minutes.
-              </Text>,
+              'Scaled Payment Links to tens of millions of annual transactions at 99.999% availability.',
+              'Cut merchant go-live time for new payment methods from days to minutes.',
             ]}
           >
-            <Paragraph spacing="dense">
-              Led Alternative Payments orchestration and the Payment Links product, collaborating
-              with commercial and product
-            </Paragraph>
-            <Paragraph spacing="narrow">
-              leaders to expand coverage and adoption.{'\u2002 '}Championed serverless-first
-              adoption and engineering standards across
-            </Paragraph>
-            <Paragraph spacing="narrow">
-              teams.{'\u2002 '}Worked closely with the CTO to ensure alignment across departments on
-              payment strategy and execution.
+            <Paragraph>
+              Led Alternative Payments orchestration and Payment Links. Worked with the CTO and
+              commercial and product leaders to expand payment coverage and adoption. Promoted
+              serverless-first engineering standards across teams.
             </Paragraph>
           </Experience>
 
@@ -159,50 +131,29 @@ export function Cv() {
             role="Principal Engineer"
             dates="Apr ’19 – Apr ’20"
             achievements={[
-              'Reduced infrastructure costs by 30% via on-demand scaling and pay-per-use rendering.',
-              'Introduced automated support playbooks that lowered ticket volume for rendering issues by 40%.',
+              'Cut infrastructure costs by 30% with on-demand scaling and pay-per-use rendering.',
+              'Reduced rendering-related support tickets by 40% with automated playbooks.',
             ]}
           >
             <Paragraph>
-              Delivered a 100x improvement in photobook rendering times, cutting average processing
-              from hours to minutes. Designed a cost-efficient, usage-based rendering service with
-              automated retries and monitoring, closely aligned with Product goals.
+              Built a photobook rendering service with automated retries and monitoring, speeding up
+              rendering by 100× and cutting average processing time from hours to minutes.
             </Paragraph>
           </Experience>
 
-          <View style={styles.previousExperience}>
-            <PreviousExperience
-              company="CloudBees"
-              href="https://www.cloudbees.com"
-              dates="Jun ’18 - Apr ’19"
-            />
-            <PreviousExperience
-              company="JPMorgan Chase & Co."
-              href="https://www.jpmorgan.com/country/uk/en/jpmorgan"
-              dates="Oct ’17 – May ’18"
-            />
-            <PreviousExperience
-              company="Lab49"
-              href="https://www.lab49.com"
-              dates="May ’17 – Oct ’17"
-            />
-            <PreviousExperience
-              company="Sapient Global Markets"
-              href="https://www.publicissapient.com"
-              dates="Aug ’16 – May ’17"
-            />
-            <PreviousExperience
-              company="Lloyds Banking Group"
-              href="https://www.lloydsbank.com"
-              dates="Apr ’16 – Aug ’16"
-            />
-          </View>
+          <Text style={styles.previousExperience}>
+            <Text style={styles.bold}>Earlier experience:</Text>{' '}
+            <CvLink href="https://www.jpmorganchase.com/">JPMorgan Chase & Co.</CvLink>,{' '}
+            <CvLink href="https://www.cloudbees.com/">CloudBees</CvLink>,{' '}
+            <CvLink href="https://www.atlassian.com/">Atlassian</CvLink>,{' '}
+            <CvLink href="https://www.sky.com/">Sky TV</CvLink>,{' '}
+            <CvLink href="https://www.lloydsbankinggroup.com/">Lloyds Banking Group</CvLink>.
+          </Text>
         </View>
 
         <Text style={styles.footer}>
-          Please refer to{' '}
-          <CvLink href="http://www.linkedin.com/in/mkramb">my Linkedin profile</CvLink> for the
-          complete list of work experiences.
+          See <CvLink href="http://www.linkedin.com/in/mkramb">LinkedIn</CvLink> for my full work
+          history.
         </Text>
       </Section>
     </CvDocument>

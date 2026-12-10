@@ -5,7 +5,7 @@ import { fontFamily } from './fonts.js';
 export const pageSize = { width: 595.276, height: 841.89 };
 const bodySize = 9.96264;
 const indent = 14.944;
-const lineHeight = '11.955pt';
+const lineHeight = '13.35pt';
 
 export const styles = StyleSheet.create({
   page: {
@@ -26,33 +26,27 @@ export const styles = StyleSheet.create({
   rule: {
     borderTopWidth: 0.398,
     borderTopColor: '#000000',
-    marginTop: 8.1,
-    marginBottom: 9.75,
+    marginTop: 12.1,
+    marginBottom: 11.75,
   },
-  firstRule: { marginTop: 7.06 },
-  experienceRule: { marginTop: 7.95, marginBottom: 9.08 },
-  sectionHeading: { fontSize: 11.9552, lineHeight: '14pt', fontWeight: 700, marginBottom: 3.05 },
+  firstRule: { marginTop: 9.06 },
+  experienceRule: { marginTop: 11.95, marginBottom: 11.08 },
+  sectionHeading: { fontSize: 11.9552, lineHeight: '14pt', fontWeight: 700, marginBottom: 4.55 },
   bulletRow: { flexDirection: 'row' },
   bulletMarker: { width: 10.56 },
   bulletText: { flex: 1, textAlign: 'justify' },
   sectionList: { marginLeft: 4.384, rowGap: 2.075 },
-  tightHighlightLine: { letterSpacing: -0.12 },
   experience: { marginLeft: indent },
-  entry: { marginBottom: 4.07 },
+  entry: { marginBottom: 8.8 },
   headingRow: { flexDirection: 'row', justifyContent: 'space-between' },
   company: { fontSize: 10.9589, lineHeight, top: -0.725 },
   smallCaps: { fontFeatureSettings: ['smcp'] },
   positionTitle: { fontWeight: 700, top: 0.13 },
-  position: { marginLeft: indent },
   italic: { fontStyle: 'italic' },
   dateApostrophe: { letterSpacing: -0.96 },
-  description: { marginLeft: indent * 2 },
+  description: { marginLeft: indent },
   paragraph: { textAlign: 'justify' },
-  denseLine: { letterSpacing: -0.18 },
-  narrowLine: { letterSpacing: -0.105, marginRight: -1.8 },
-  achievements: { marginLeft: 6.38, marginRight: -1.8 },
-  tightAchievement: { letterSpacing: -0.13 },
+  achievements: { marginLeft: 6.38 },
   previousExperience: { marginTop: 3.98 },
-  previousEntry: { marginBottom: 2.075 },
   footer: { marginTop: 4.2, textAlign: 'center', fontStyle: 'italic' },
 });
